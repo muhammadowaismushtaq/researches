@@ -16,7 +16,7 @@ Worked on a funded field study under Dr. Nazia Nazeer. Details will be added aft
 
 ### 3. [AI-Augmented Agile MVP Development for Lean Tech Startups](./ai-augmented-agile-mvp-development)
 **MS Software Project Management thesis, FAST-NUCES · 2025–2026**
-How small startup teams can use AI in Agile delivery. Preprint: [DOI 10.21203/rs.3.rs-10346557/v1](https://doi.org/10.21203/rs.3.rs-10346557/v1), under review.
+How small startup teams can use AI in Agile delivery. Preprint: [DOI 10.21203/rs.3.rs-10346557/v1](https://doi.org/10.21203/rs.3.rs-10346557/v1).
 
 ### 4. [Explainable, Sentiment-Aware Portfolio Decisions](./explainable-sentiment-aware-portfolio-decisions)
 **Research plan (draft) · in progress**

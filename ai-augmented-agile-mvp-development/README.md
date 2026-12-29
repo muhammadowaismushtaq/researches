@@ -3,7 +3,6 @@
 **MS thesis, Software Project Management, FAST-NUCES · 2025–2026 · Muhammad Owais Mushtaq (sole author)**
 
 - **Paper:** [DOI 10.21203/rs.3.rs-10346557/v1](https://doi.org/10.21203/rs.3.rs-10346557/v1) (Research Square preprint, CC BY 4.0)
-- **Status:** under review at *Innovations in Systems and Software Engineering* (Springer)
 - **Plain-language summary:** [Gist.Science](https://gist.science/paper/rs/rs-10346557)
 
 ---
